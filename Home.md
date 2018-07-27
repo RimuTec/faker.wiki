@@ -1,0 +1,21 @@
+Welcome to the Faker wiki!
+
+Faker is an easy to use library for generating fake, yet realistically looking data that you can use for testing, preparing presentations or creating screenshots.
+
+# Available Generator Classes
+* Address
+* Business
+* Code
+* Company
+* Date
+* Educator
+* Finance
+* IDNumber
+* Internet
+* Job
+* Lorem
+* Name
+* PhoneNumber
+* RandomNumber
+
+More classes will be added over time.
