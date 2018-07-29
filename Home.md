@@ -22,3 +22,6 @@ More classes will be added over time.
 
 # Locale
 To set the locale use property [`Config.Locale`](https://github.com/RimuTec/Faker/wiki/Class-Config). Default for the library is "en".
+
+# Name Clashes
+In case of name clashes with other classes in your code base or in 3rd party libraries, use one of [these techniques](https://github.com/RimuTec/Faker/wiki/Name-Clashes).
