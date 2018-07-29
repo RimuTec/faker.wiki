@@ -1,2 +1,2 @@
 # Properties
-- Locale
+- string Locale { get; set; }
