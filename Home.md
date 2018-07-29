@@ -2,7 +2,7 @@ Welcome to the Faker wiki!
 
 Faker is an easy to use library for generating fake, yet realistically looking data that you can use for testing, preparing presentations or creating screenshots.
 
-# Generator Classes
+# Data Generators
 * [Address](https://github.com/RimuTec/Faker/wiki/Class-Address)
 * [Business](https://github.com/RimuTec/Faker/wiki/Class-Business)
 * [Code](https://github.com/RimuTec/Faker/wiki/Class-Code)
