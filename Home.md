@@ -4,7 +4,7 @@ Faker is an easy to use library for generating fake, yet realistically looking d
 
 # Available Generator Classes
 * [Address](https://github.com/RimuTec/Faker/wiki/Address)
-* Business
+* [Business](https://github.com/RimuTec/Faker/wiki/Business)
 * Code
 * Company
 * Date
