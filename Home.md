@@ -12,7 +12,7 @@ Faker is an easy to use library for generating fake, yet realistically looking d
 * [Finance](https://github.com/RimuTec/Faker/wiki/Class-Finance)
 * [IdNumber](https://github.com/RimuTec/Faker/wiki/Class-IdNumber)
 * [Internet](https://github.com/RimuTec/Faker/wiki/Class-Internet)
-* Job
+* [Job](https://github.com/RimuTec/Faker/wiki/Class-Job)
 * Lorem
 * Name
 * PhoneNumber
