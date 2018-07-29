@@ -19,3 +19,6 @@ Faker is an easy to use library for generating fake, yet realistically looking d
 * [RandomNumber](https://github.com/RimuTec/Faker/wiki/Class-RandomNumber)
 
 More classes will be added over time.
+
+# Locale
+To set the locale use property [`Config.Locale`](https://github.com/RimuTec/Faker/wiki/Class-Config). Default for the library is "en".
