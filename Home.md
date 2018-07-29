@@ -14,7 +14,7 @@ Faker is an easy to use library for generating fake, yet realistically looking d
 * [Internet](https://github.com/RimuTec/Faker/wiki/Class-Internet)
 * [Job](https://github.com/RimuTec/Faker/wiki/Class-Job)
 * [Lorem](https://github.com/RimuTec/Faker/wiki/Class-Lorem)
-* Name
+* [Name](https://github.com/RimuTec/Faker/wiki/Class-Name)
 * PhoneNumber
 * RandomNumber
 
