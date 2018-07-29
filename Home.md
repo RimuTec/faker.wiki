@@ -15,7 +15,7 @@ Faker is an easy to use library for generating fake, yet realistically looking d
 * [Job](https://github.com/RimuTec/Faker/wiki/Class-Job)
 * [Lorem](https://github.com/RimuTec/Faker/wiki/Class-Lorem)
 * [Name](https://github.com/RimuTec/Faker/wiki/Class-Name)
-* PhoneNumber
+* [PhoneNumber](https://github.com/RimuTec/Faker/wiki/Class-PhoneNumber)
 * RandomNumber
 
 More classes will be added over time.
