@@ -10,7 +10,7 @@ Faker is an easy to use library for generating fake, yet realistically looking d
 * Date
 * Educator
 * Finance
-* IDNumber
+* IdNumber
 * Internet
 * Job
 * Lorem
